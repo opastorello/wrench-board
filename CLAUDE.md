@@ -611,12 +611,14 @@ rather than add new emoji; chrome icons still get SVG.
 
 ### Copy
 
-UI strings are authored in **English** with `data-i18n` keys; a parallel
-translation layer (`web/js/i18n.js`) emits the French the user sees
-(« Bibliothèque », « Graphe de connaissances », « Démarrer diagnostic »…).
-Tag every new UI string, button label and helper text with a `data-i18n`
-key — never hard-code a single language. Code identifiers, console logs,
-and comments stay in English; so do all model-facing prompts.
+UI strings are authored in **English** with `data-i18n` keys; the
+translation layer (`web/js/i18n.js`) serves **five locales**: English
+(`en`), French (`fr`), Simplified Chinese (`zh`), Hindi (`hi`), and
+Portuguese (`pt`). New locales = drop `_modules/{module}.{lang}.json`
+files, add the lang to `SUPPORTED` in `i18n.js`, and seed an empty bucket
+in `dicts`. Tag every new UI string, button label and helper text with a
+`data-i18n` key — never hard-code a single language. Code identifiers,
+console logs, and comments stay in English; so do all model-facing prompts.
 
 ### Don'ts
 

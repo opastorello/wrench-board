@@ -1,0 +1,98 @@
+{
+  "title": "Banco de Memória",
+  "subtitle": "Pack de conhecimento determinístico produzido pelo pipeline V2. Navegue pelo registro, grafo de conhecimento, regras de diagnóstico, fichas de componentes e veredito de auditoria.",
+  "title_with_device": "Banco de Memória <span class=\"sub\" style=\"color:var(--text-3);font-weight:400;font-size:14px;margin-left:10px\">· {device}</span>{form}",
+  "picker": {
+    "label": "Pack",
+    "empty_option": "(sem pack)"
+  },
+  "search": {
+    "placeholder": "Filtrar o pack (refdes, sintoma, mecanismo…)",
+    "esc_hint": "ESC limpa"
+  },
+  "blocks": {
+    "registry_heading": "Vocabulário canônico",
+    "graph_heading": "Grafo de conhecimento",
+    "rules_heading": "Regras de diagnóstico",
+    "dictionary_heading": "Fichas de componentes",
+    "audit_heading": "Veredito de auditoria"
+  },
+  "empty": {
+    "title": "Nenhum pack disponível",
+    "body_default": "Nenhum pack de conhecimento disponível. Execute o pipeline para gerar um.",
+    "load_failed": "Não foi possível carregar o pack « {slug} »."
+  },
+  "verdict": {
+    "none_title": "Nenhuma auditoria foi escrita para este pack ainda.",
+    "none_label": "AUDITORIA · não executada",
+    "approved_label": "AUDITORIA · aprovado",
+    "needs_revision_label": "AUDITORIA · revisão",
+    "rejected_label": "AUDITORIA · rejeitado",
+    "unknown_label": "AUDITORIA · desconhecido",
+    "consistency": "consistência"
+  },
+  "counts": {
+    "components": "componentes",
+    "signals": "sinais",
+    "nodes": "nós",
+    "edges": "arestas",
+    "rules": "regras",
+    "sheets": "fichas",
+    "rules_count": "<b>{n}</b> regras",
+    "rules_count_zero": "<b>0</b> regras",
+    "sheets_count": "<b>{n}</b> fichas",
+    "sheets_count_zero": "<b>0</b> fichas",
+    "registry_count": "<b>{c}</b> componentes · <b>{s}</b> sinais",
+    "graph_count": "<b>{n}</b> nós · <b>{e}</b> arestas"
+  },
+  "registry": {
+    "missing": "registry.json ausente. Pipeline não executado.",
+    "components_heading": "Componentes ({n})",
+    "signals_heading": "Sinais ({n})",
+    "no_components": "Sem componentes.",
+    "no_signals": "Sem sinais.",
+    "th_refdes": "Refdes",
+    "th_type": "Tipo",
+    "th_aliases": "Aliases",
+    "th_description": "Descrição",
+    "th_canonical": "Nome canônico",
+    "th_nominal_voltage": "Tensão nominal"
+  },
+  "graph": {
+    "missing": "knowledge_graph.json ausente.",
+    "no_edges": "Sem arestas no grafo.",
+    "stat_symptoms": "Sintomas",
+    "stat_components": "Componentes",
+    "stat_nets": "Redes",
+    "stat_edges": "Arestas"
+  },
+  "rules": {
+    "missing": "rules.json ausente.",
+    "none": "Sem regras de diagnóstico.",
+    "no_symptom": "(sem sintoma)",
+    "h_symptoms": "Sintomas",
+    "h_likely_causes": "Causas prováveis",
+    "h_diagnostic_steps": "Passos de diagnóstico",
+    "h_sources": "Fontes",
+    "expected": "esperado {value}",
+    "conf_label": "conf {value}"
+  },
+  "dictionary": {
+    "missing": "dictionary.json ausente.",
+    "none": "Sem fichas de componentes.",
+    "th_refdes": "Refdes",
+    "th_role": "Função",
+    "th_package": "Pacote",
+    "th_failure_modes": "Modos de falha",
+    "th_notes": "Notas"
+  },
+  "audit": {
+    "missing": "audit_verdict.json ausente. O pipeline ainda não auditou este pack.",
+    "headline_approved": "Auditoria aprovada: o pack é consistente com o registro.",
+    "headline_needs_revision": "Auditoria: revisão solicitada. Desvio detectado, correções esperadas.",
+    "headline_rejected": "Auditoria rejeitada: pack inconsistente, inutilizável como está.",
+    "headline_unknown": "Status de auditoria desconhecido.",
+    "files_to_rewrite": "Arquivos a reescrever",
+    "drift_heading": "Desvio detectado ({n})"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "sidebar": {
+    "title": "Recentes",
+    "aria": "Reparos recentes",
+    "delete_aria": "Excluir este reparo",
+    "delete_title": "Excluir",
+    "count_one": "{n} reparo",
+    "count_many": "{n} reparos",
+    "state_building": "Construindo",
+    "state_paused": "Precisa de confirmação",
+    "state_failed": "Construção falhou",
+    "locked_hint": "O pack de conhecimento está sendo construído. Você pode fechar esta página; ele continua.",
+    "resume_aria": "Assistir o progresso desta construção"
+  },
+  "hero": {
+    "title": "Seu assistente de reparo de hardware.",
+    "sub": "Me dê seu dispositivo e o sintoma: vou construir o conhecimento e abrir o diagnóstico.",
+    "device_placeholder": "Dispositivo (ex: MNT Reform motherboard, iPhone 11, Framework 13)",
+    "device_aria": "Qual dispositivo",
+    "symptom_placeholder": "Sintoma (ex: não liga, não carrega, tela preta)",
+    "symptom_aria": "Qual é o sintoma",
+    "submit": "Iniciar diagnóstico"
+  },
+  "preflight": {
+    "badge": "Novo dispositivo",
+    "title": "Iniciar o diagnóstico · {device}",
+    "intro": "Nenhuma ficha de conhecimento existe para este dispositivo ainda. Iniciando construção do zero.",
+    "credit": "Este diagnóstico usa 1 crédito para construir o pack de conhecimento do dispositivo.",
+    "time": "Construir o pack completo pode levar mais de 15 minutos. Você pode fechar esta página; ele continua construindo.",
+    "schematic_label": "Esquemático: agora é o momento de adicionar",
+    "schematic_none": "Nenhum esquemático fornecido. Se você tiver o PDF do esquemático, adicione-o agora. Isso melhora significativamente o pack.",
+    "schematic_attached": "Esquemático anexado. Será ingerido para melhorar o pack.",
+    "schematic_replace": "Escolher um PDF diferente",
+    "email_optin": "Me avise por email quando o dispositivo estiver pronto, assim não preciso esperar aqui.",
+    "close": "Fechar",
+    "cancel": "Cancelar",
+    "confirm": "Iniciar o diagnóstico"
+  },
+  "timeline": {
+    "title_default": "Construindo a ficha de conhecimento…",
+    "title_build": "Construindo a ficha · {device}",
+    "title_expand": "Enriquecimento direcionado · {device}",
+    "title_loading": "Carregando ficha · {device}",
+    "title_ready": "Ficha pronta · {status}",
+    "title_failed": "Pipeline falhou",
+    "title_queued": "Na fila · posição {position}",
+    "elapsed": "Decorrido · {n}s",
+    "phase_scout": "Scout · pesquisa web",
+    "phase_registry": "Registry · vocabulário canônico",
+    "phase_mapper": "Mapper · refdes ↔ grafo",
+    "phase_writers": "Writers · grafo + regras + glossário",
+    "phase_audit": "Auditor · validação",
+    "phase_schematic_ingest": "Esquemático · visão página por página",
+    "phase_device_kind": "Tipo de dispositivo · classificação",
+    "phase_expand": "Pesquisa direcionada no seu sintoma",
+    "detail": "detalhe",
+    "detail_hide": "ocultar",
+    "step": {
+      "search_round": "busca web · rodada {index}",
+      "page": "página {index}/{total}",
+      "writer_graph": "grafo ✓ {count} nós",
+      "writer_rules": "regras ✓ {count}",
+      "writer_dict": "glossário ✓ {count}",
+      "audit": "auditando",
+      "revision": "revisão {index}"
+    }
+  },
+  "status": {
+    "pipeline_started": "Pipeline iniciado em {device}.",
+    "queued": "Aguardando: posição {position} na fila ({ahead} na frente). O diagnóstico inicia automaticamente assim que um slot liberar.",
+    "checking": "Salvando seu reparo e verificando se já conheço este dispositivo…",
+    "rule_match": "Já conheço este caso ({rule_id}). Abrindo o diagnóstico…",
+    "device_known": "Já conheço {device}. Abrindo o diagnóstico…",
+    "expand": "Conheço {device}. Adicionando seu sintoma específico (~3 min).",
+    "build_new": "Novo para mim: construindo a ficha em segundo plano. Fique à vontade para assistir.",
+    "build_delay": "Novo dispositivo: preparando sua ficha de conhecimento. Isso pode levar um tempo. Você pode fechar esta página e voltar, ela continua construindo.",
+    "notify_armed": "Pronto. Enviaremos um email assim que o dispositivo estiver pronto.",
+    "ready": "Tudo pronto. Abrindo o diagnóstico…",
+    "ws_lost": "Conexão do pipeline perdida. Recarregue a página se nada se mover.",
+    "error_create": "Criação falhou: {error}",
+    "error_pipeline": "Erro: {error}.",
+    "error_unknown": "desconhecido",
+    "error_invalid_response": "resposta do servidor inválida",
+    "error_delete": "Exclusão falhou: {error}",
+    "validation_device": "Seja mais específico sobre o dispositivo (pelo menos algumas palavras).",
+    "validation_symptom": "Descreva o sintoma um pouco mais."
+  },
+  "delete": {
+    "confirm": "Excluir este reparo? A conversa e as notas do agente serão permanentemente apagadas."
+  },
+  "kind": {
+    "none": "(tipo de dispositivo, opcional)",
+    "aria": "Tipo de dispositivo"
+  },
+  "knowledge": {
+    "button": "Adicionar conhecimento",
+    "aria": "Adicionar conhecimento sobre o dispositivo",
+    "badge": "Opcional",
+    "title": "Adicionar conhecimento sobre o dispositivo",
+    "close": "Fechar",
+    "intro": "Mais contexto constrói um pack mais preciso. Tudo aqui é opcional.",
+    "done": "Concluído"
+  },
+  "board_number": {
+    "label": "Número da placa (opcional)",
+    "placeholder": "820-02016",
+    "aria": "Número da placa",
+    "hint": "Gravado na PCB. Desbloqueia as especificidades conhecidas da sua revisão exata."
+  },
+  "schematic": {
+    "cta": "Anexar um PDF de esquemático (opcional)",
+    "aria": "PDF do esquemático",
+    "already_ingested": "Esquemático já ingerido ✓ (não precisa anexar)"
+  },
+  "suggest": {
+    "aria": "Sugestões de dispositivos",
+    "draft": "rascunho",
+    "graph_label": "grafo",
+    "graph_title": "Grafo elétrico pronto"
+  },
+  "tools": {
+    "stock": "Estoque"
+  },
+  "free": {
+    "locked_hint": "Plano gratuito: escolha um dispositivo já analisado (✓) da lista para iniciar um diagnóstico.",
+    "upgrade_cta": "Atualize para Pro para analisar um novo dispositivo →"
+  },
+  "catalogue": {
+    "button": "Navegar dispositivos",
+    "aria": "Navegar dispositivos disponíveis",
+    "title": "Dispositivos disponíveis",
+    "search_placeholder": "Buscar dispositivo, marca, número de placa…",
+    "filter_aria": "Filtrar por tipo de dispositivo",
+    "filter_all": "Todos",
+    "empty": "Nenhum dispositivo corresponde.",
+    "draft": "rascunho",
+    "graph": "grafo",
+    "fiche_back": "Todos os dispositivos",
+    "fiche_known": "O que sabemos",
+    "fiche_registry": "Registro",
+    "fiche_graph": "Grafo de conhecimento",
+    "fiche_rules": "Regras de diagnóstico",
+    "fiche_dictionary": "Glossário",
+    "fiche_boardview": "Boardview",
+    "fiche_schematic": "Esquemático",
+    "fiche_symptom_placeholder": "Descreva o problema (ex: não liga, não carrega)",
+    "fiche_launch": "Iniciar diagnóstico",
+    "fiche_draft_locked": "Este dispositivo ainda está sendo construído — diagnóstico indisponível por enquanto.",
+    "present": "sim",
+    "absent": "não",
+    "button_short": "Navegar",
+    "crumb_types": "Tipos"
+  }
+}
